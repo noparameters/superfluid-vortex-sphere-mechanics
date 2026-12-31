@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="pearlCore" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#e0f7ff"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </radialGradient>
+    <linearGradient id="goldEq" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <!-- 12% outer margin respected; high-contrast emblem legible on light and dark themes -->
+  <circle cx="128" cy="128" r="96" fill="#081426" stroke="#38bdf8" stroke-width="5"/>
+  <!-- Polar Suction Funnels (Cyan IN) -->
+  <path d="M 96 42 Q 128 84 128 102 Q 128 84 160 42" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 128 32 L 128 96" fill="none" stroke="#7dd3fc" stroke-width="4" stroke-dasharray="5 5"/>
+  <path d="M 96 214 Q 128 172 128 154 Q 128 172 160 214" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 128 224 L 128 160" fill="none" stroke="#7dd3fc" stroke-width="4" stroke-dasharray="5 5"/>
+  <!-- 4-Sphere Alpha Square Frame -->
+  <rect x="92" y="92" width="72" height="72" rx="8" transform="rotate(45 128 128)" fill="none" stroke="#7dd3fc" stroke-width="2.5" opacity="0.7"/>
+  <!-- Central Unit Pearl -->
+  <circle cx="128" cy="128" r="34" fill="url(#pearlCore)" stroke="#e0f2fe" stroke-width="2.5"/>
+  <!-- Equatorial Outflow Belt (Liquid Gold OUT at 90 degrees) -->
+  <ellipse cx="128" cy="128" rx="88" ry="22" fill="none" stroke="url(#goldEq)" stroke-width="7"/>
+  <circle cx="40" cy="128" r="6" fill="#fde68a"/>
+  <circle cx="216" cy="128" r="6" fill="#fde68a"/>
+</svg>

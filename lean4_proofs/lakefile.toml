@@ -1,0 +1,6 @@
+name = "superfluid_mechanics"
+version = "2.0.0"
+defaultTargets = ["SuperfluidMechanics"]
+
+[[lean_lib]]
+name = "SuperfluidMechanics"

@@ -1,0 +1,12 @@
+{
+  "name": "superfluid-sphere-mechanics",
+  "displayName": "Superfluid Sphere Mechanics",
+  "version": "2.2.0",
+  "description": "Three-Axiom Superfluid Vortex-Sphere Mechanics (v2.2.0): construct, verify, and visualize structures from the 1:8 Seed-Pearl, K=4 Unit Pearl (39.664-deg polar drain, 2:1 quadrupole ratio), and M=0..5 Compound Atomic Spin Envelope to symmetric 350-bond Au-197, mechanical color & phases, H2O, ATP, RNA, FORGE-v4 primes, Lean 4 proofs, and Tier 7 cosmology.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Construct and verify a 3D molecule or atomic core across the M=0..5 octave ladder under the 3 axioms",
+    "Explain why Carbon has Q=(0,0,0) neutrality or why Gold-197 is solid while Mercury-200 is liquid",
+    "Verify a custom 3D sphere assembly with check_continuous_3d and compute its macro-quadrupole tensor"
+  ]
+}
