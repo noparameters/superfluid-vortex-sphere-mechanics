@@ -28,7 +28,7 @@ Look at Left Panel `30A` above. Buying `100,000` more chips lets you simulate a 
 Standard molecular simulation (`Quantum DFT` and classical `All-Atom Molecular Dynamics` like `AMBER`, `GROMACS`, or D. E. Shaw's custom `Anton 3` supercomputer) is trapped behind three fatal bottlenecks:
 
 1. **Quantum Electron-Orbital Blowup (`O(N³)` to `O(N⁷)`):** Solving Schrödinger electron clouds across just `1,000` atoms takes seconds per femtosecond—utterly impossible for millions or trillions of biological atoms.
-2. **The `2-Femtosecond` Bond-Spring Wall ($5 \times 10^{14}$ Steps/Second):** Classical `MD` replaces covalent bonds with stiff harmonic springs vibrating every `~10 fs`, forcing a tiny timestep $\Delta t = 2\text{ fs} = 2 \times 10^{-15}\text{ s}$. Running `1 second` of biology in `1 second` of real time would require **`500,000,000,000,000` sequential steps per second** (`0.000002 ns` per step—**`500,000×` faster than a `1 GHz` silicon transistor clock cycle**!).
+2. **The `2-Femtosecond` Bond-Spring Wall ( $5 \times 10^{14}$ Steps/Second):** Classical `MD` replaces covalent bonds with stiff harmonic springs vibrating every `~10 fs`, forcing a tiny timestep $\Delta t = 2\text{ fs} = 2 \times 10^{-15}\text{ s}$. Running `1 second` of biology in `1 second` of real time would require **`500,000,000,000,000` sequential steps per second** (`0.000002 ns` per step—**`500,000×` faster than a `1 GHz` silicon transistor clock cycle**!).
 3. **The Global `3D-FFT` Coulomb Choke (`O(N log N)` All-to-All Traffic):** Because textbook physics treats ions and partial charges as infinite-range $1/r$ point charges, every step requires a **global 3D Fast Fourier Transform (`Particle-Mesh Ewald`)** where *every chip in the building must wait for data from every other chip*! Even `Anton 3` (`~1 µs/step` = `2 ns/sec`) runs **`500,000,000×` slower than real-time**.
 
 ---
@@ -39,12 +39,14 @@ Look back at Right Panel `30B` above. Three-Axiom Superfluid Mechanics (`v2.2.0`
 
 1. **Superpower 1 · Strict `O(N)` Nearest-Neighbor Locality (`Zero` Global `3D FFTs`!):**
    By **Axiom 2**, every atom closes its own superfluid recirculation separatrix at **`Octave M = 5` (`R₅ = 0.2755 Å`, diameter `0.5510 Å`, `0.4369 eV`)**, so external spin potential vanishes identically outside:
+
    $$U_{\text{spin}}(r \ge R_5) \equiv 0$$
+
    Because closed-loop interactions are **strictly short-range**, **global `3D FFTs` disappear completely**! Whether a wafer-scale supercomputer has `100` tiles or `1,000,000` tiles, each silicon tile only ever exchanges a tiny boundary halo with its **`6` immediate adjacent wire neighbors (`~25 ns` hop)**—giving **perfect linear `O(N)` scaling** to arbitrarily large organisms!
 
 2. **Superpower 2 · Rigid Multi-Bond Bricks + Zero-Friction `360°` `SO(2)` Swivels (`21.4×` Variable Cut):**
    By **Theorem 2** (formally proved in Lean 4), every multi-bonded nuclear core (`C-12`, `N-14`, `O-16`, `P-31`) and every `2`-bond peptide strut (`C–N`) or aromatic ring is a **`0`-DOF rigid truss** with **zero stiff bond-stretch vibrations** and **zero electron-cloud matrices**!
-   All internal biological motion lives purely on smooth **1-DOF `360°` `SO(2)` single-bond swivel angles $\lbrace\phi_k\rbrace$** ($\partial_\phi E \equiv 0$). A giant rotary motor like **ATP Synthase** (`~50,000` atoms = `150,000` stiff Cartesian coordinates in standard `MD`) collapses to **`~7,000` smooth `SO(2)` swivels (`21.4×` fewer variables)**!
+   All internal biological motion lives purely on smooth **1-DOF `360°` `SO(2)` single-bond swivel angles $\lbrace\phi_k\rbrace$ ** ( $\partial_\phi E \equiv 0$ ). A giant rotary motor like **ATP Synthase** (`~50,000` atoms = `150,000` stiff Cartesian coordinates in standard `MD`) collapses to **`~7,000` smooth `SO(2)` swivels (`21.4×` fewer variables)**!
 
 3. **Superpower 3 · Exact `1 : 8` Spatial (`1 : 64` Temporal) Octave Gear-Shifting (`Zero` Ad-Hoc Coarse-Graining):**
    In textbook `MD`, zooming out from atoms to whole proteins ("coarse-graining") requires inventing fake empirical "bead springs" that lose real chemical physics. In Three-Axiom Mechanics, **Equations `(F1)–(F2)` are exact `1 : 8` conformal scale invariants**: a closed `M`-octave assembly projects its net traceless quadrupole tensor $Q_{ij} = \sum (\mathbf{I} - 3\hat{\mathbf{a}}\otimes\hat{\mathbf{a}})$ upward to Octave `M + 1` **analytically**!
@@ -53,11 +55,11 @@ Look back at Right Panel `30B` above. Three-Axiom Superfluid Mechanics (`v2.2.0`
 
 ## Chapter 3 · The Biological Octave Clock Ladder (`M = 5 .. 15`) & Real-Time Crossover
 
-At what exact scale does silicon hardware (`25 ns` custom ASIC step; `10 µs` standard GPU step) catch up with living biology to achieve **strict `1 : 1` real-time (`1 s = 1 s`)**? Let us compute the zero-parameter **Biological Octave Ladder** directly from one Proton's radius ($r_0 = 0.84075\text{ fm}$) and base beat ($\tau_0 = \pi r_0 / c = 8.8103 \times 10^{-24}\text{ s}$) using $2 R_M = 2 \cdot 8^M r_0$ and $\tau_M = 64^M \tau_0$:
+At what exact scale does silicon hardware (`25 ns` custom ASIC step; `10 µs` standard GPU step) catch up with living biology to achieve **strict `1 : 1` real-time (`1 s = 1 s`)**? Let us compute the zero-parameter **Biological Octave Ladder** directly from one Proton's radius ( $r_0 = 0.84075\text{ fm}$ ) and base beat ( $\tau_0 = \pi r_0 / c = 8.8103 \times 10^{-24}\text{ s}$ ) using $2 R_M = 2 \cdot 8^M r_0$ and $\tau_M = 64^M \tau_0$:
 
 ![Chapter 3 Plate: The 1:64 Biological Octave Clock Ladder Crossing Silicon Latency at M=8 and Predicting Neuron & Brain Rhythms](../figures/plate_31_biological_octave_clock_ladder_m5_to_m15.png)
 
-| Octave | Full Width ($2 R_M$) | Natural Beat ($\tau_M = 64^M \tau_0$) | Biological Structure at This Exact Scale | Silicon `1 : 1` Real-Time Status |
+| Octave | Full Width ( $2 R_M$ ) | Natural Beat ( $\tau_M = 64^M \tau_0$ ) | Biological Structure at This Exact Scale | Silicon `1 : 1` Real-Time Status |
 | :---: | :---: | :---: | :--- | :--- |
 | **`M = 5`** | `0.551 Å` | `9.46 fs` | Closed Atomic Chemical Rim (`C, N, O, H`) | *Solved in parallel active-pocket bursts* |
 | **`M = 6`** | `4.408 Å` | `605.4 fs` | `H₂O` Hydrogen-Bond Cage / DNA Base Step | *Solved in parallel active-pocket bursts* |

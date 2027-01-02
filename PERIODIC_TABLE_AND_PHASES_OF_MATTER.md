@@ -20,17 +20,19 @@ Watch how building upward from `1` pearl constructs the Periodic Table mechanica
 1. **Hydrogen `H-1` (`1` Pearl, `0` Internal Bonds, `Frost-White #F6FCFF`):**
    Exposes `2` open Cyan polar intakes and `1` open `360°` Gold equatorial rim—acting as nature's universal single-bond swivel pin!
 2. **Helium `He-4` (`4` Pearls, `4` Bonds = `1.000 B/Sph`, `Q = (−2, −2, +4)`):**
-   Because every `90°` bond links an Equator (`E`) to a Pole (`P`), single-pearl `3`-rings and `5`-rings are **mathematically impossible** (odd cycles force an illegal `E–E` or `P–P` clash!). Four pearls (`2p + 2n`) lock the unique minimal planar `1-IN / 1-OUT` square with zero net spin ($\mathbf{S}_{\text{tot}} = \mathbf{0}$) and **zero open equatorial hooks**—explaining both why **`He-4` is an inert noble gas** down to `2.17 K` AND why heavy nuclei assemble out of `He-4` alpha bricks!
+   Because every `90°` bond links an Equator (`E`) to a Pole (`P`), single-pearl `3`-rings and `5`-rings are **mathematically impossible** (odd cycles force an illegal `E–E` or `P–P` clash!). Four pearls (`2p + 2n`) lock the unique minimal planar `1-IN / 1-OUT` square with zero net spin ( $\mathbf{S}_{\text{tot}} = \mathbf{0}$ ) and **zero open equatorial hooks**—explaining both why **`He-4` is an inert noble gas** down to `2.17 K` AND why heavy nuclei assemble out of `He-4` alpha bricks!
 3. **Carbon `C-12` (`3α = 12` Pearls, `15` Bonds = `1.250 B/Sph`, Exact `Q = (0, 0, 0)`!):**
    Snap three `He-4` squares together mutually perpendicular on the **`XY`, `YZ`, and `XZ` planes**! Sum the quadrupole tensor across all `12` spin axes:
+
    $$\mathbf{Q}_{\text{Carbon-12}} = (-2 + 4 - 2, \quad -2 - 2 + 4, \quad +4 - 2 - 2) = \mathbf{(0, \quad 0, \quad 0) \quad (\text{EXACT ZERO!})}$$
+
    **Carbon-12 is the first 3D-balanced element in the universe whose macroscopic quadrupole self-repulsion cancels identically across all three spatial axes**—allowing Carbon to chain endlessly in `3D` into **clear sparkling diamond** and **every living `CHNOPS` molecule**!
 4. **Nitrogen `N-14` (`14` Pearls, `18` Bonds, `Q = (−1, −1, +2)`) & Oxygen `O-16` (`4α = 16` Pearls, `24` Bonds, `Q = (−8, −8, +16)`):**
-   `N-14` tucks a pinched `3`-bond Deuteron (`H-2`) dimer into Carbon's tripod cleft—creating triple-locked `N₂` air molecules and directional peptide/DNA latches—while `O-16` locks four coplanar `He-4` bricks into a `2 × 2` power plate (`1.500` bonds/pearl!), exposing angled polar slots that lock two antiparallel `H-1` pins at **exact $\arccos(-2/7) = 106.6015^\circ$** to form `18`-pearl liquid **`H₂O`**!
+   `N-14` tucks a pinched `3`-bond Deuteron (`H-2`) dimer into Carbon's tripod cleft—creating triple-locked `N₂` air molecules and directional peptide/DNA latches—while `O-16` locks four coplanar `He-4` bricks into a `2 × 2` power plate (`1.500` bonds/pearl!), exposing angled polar slots that lock two antiparallel `H-1` pins at **exact $\arccos(-2/7) = 106.6015^\circ$ ** to form `18`-pearl liquid **`H₂O`**!
 
 ### 2. The Mechanical Theory of Color (`4 E₅ .. 7 E₅` Visible Harmonics, `Panel 50B`)
 Why is Oxygen's glow ruby-red, Phosphorus amber, Gold warm yellow-gold, Sulfur bright yellow, Nitrogen indigo-blue, and Diamond crystal-clear?
-Look at the closed chemical rim **`Octave M = 5`**: its base energy is **$E_5 = 0.4369\text{ eV}$**, so its `4th` through `7th` standing rim harmonics ($4 E_5 = 1.75\text{ eV}$/`709 nm` Red $\to$ $7 E_5 = 3.06\text{ eV}$/`405 nm` Violet) **span the exact human visible spectrum**!
+Look at the closed chemical rim **`Octave M = 5`**: its base energy is $\mathbf{E_5 = 0.4369\text{ eV}}$, so its `4th` through `7th` standing rim harmonics ( $4 E_5 = 1.75\text{ eV}$ / `709 nm` Red $\to$ $7 E_5 = 3.06\text{ eV}$ / `405 nm` Violet) **span the exact human visible spectrum**!
 
 - **Zero Quadrupole Bias (`C-12`, `Q = (0,0,0)`):** Zero directional tint $\implies$ **Achromatic Diamond-Silver (`#C8DAEC`)**!
 - **Broad Planar Alpha Plates (`O-16`, `Q_z = +16`):** Resonates at warm **`~4.1 E₅ ≈ 650–690 nm` Ruby-Crimson (`#FF4860`)** (and red hemoglobin/rust)!
@@ -44,15 +46,15 @@ Look at the closed chemical rim **`Octave M = 5`**: its base energy is **$E_5 = 
 ![Chapter 2 Plate: Gas vs. Swivel Liquid vs. Rigid Solid and the Delta-z = 4 Neutron Gasket Theorem](../figures/plate_51_mechanical_phases_of_matter_gas_liquid_solid.png)
 
 ### 1. Gas (`0` Hooks) vs. Liquid (`1`-Bond `360°` Swivels) vs. Solid (`2+` Bond Trusses) (`Panel 51A`)
-By **Theorem 2**, phases of matter follow directly from `90°` port topology at ambient thermal chop ($\varepsilon_{\text{bg}} = 38.8\text{ meV}$ at `300 K`):
+By **Theorem 2**, phases of matter follow directly from `90°` port topology at ambient thermal chop ( $\varepsilon_{\text{bg}} = 38.8\text{ meV}$ at `300 K`):
 
 - **Gas (`0` Unpaired Hooks):** Self-capped spheres/dimers (`He-4`, `Ne`, `N₂`, `O₂`) have `U_spin = 0` outside `R_5` and fly ballistically between elastic bounces.
-- **Liquid (`1` Single `90°` Bond = `360°` Frictionless Swivel):** Because a pearl's Cyan polar drain cone is circularly symmetric (`SO(2)`), **a single `90°` bond rotates `360°` with identically zero angular restoring torque ($\partial_\phi E \equiv 0$)**—keeping molecules cohesively tethered while flowing freely past one another (`106.60°` liquid water)!
+- **Liquid (`1` Single `90°` Bond = `360°` Frictionless Swivel):** Because a pearl's Cyan polar drain cone is circularly symmetric (`SO(2)`), **a single `90°` bond rotates `360°` with identically zero angular restoring torque ( $\partial_\phi E \equiv 0$ )**—keeping molecules cohesively tethered while flowing freely past one another (`106.60°` liquid water)!
 - **Solid (`2+` Non-Collinear Bonds = `0`-DOF Rigid Truss):** Adding a second non-collinear `90°` bond locks rotation completely, freezing rigid crystalline solids, metals, and diamond!
 
 ### 2. Why Heavy Nuclei Need Extra Neutrons (`The Δz = 4 Neutron Gasket Theorem`, `Panel 51B`)
-Standard nuclear physics claims heavy atoms need extra neutrons *"to dilute proton Coulomb repulsion."* Our Python verifier tests all $3^8 = 6,561$ orthogonal spin assignments on a flush `2 × 2 × 2` tangent cube ($\Delta z = 2$) and proves **0 valid states exist**—stacking two `He-4` sheets flush at $\Delta z = 2$ forces illegal Equator-on-Equator clashes!
-To build 3D heavy elements, nature separates `He-4` sheets to **$\Delta z = 4$** and bolts **`−Z` Neutron Gaskets** into the `z = ±2` bridge pockets on `(g_x + g_y) mod 4 = 0` (`P-31`, `Cl-35`, `Fe-56`, `Au-197`, `Hg-200`)!
+Standard nuclear physics claims heavy atoms need extra neutrons *"to dilute proton Coulomb repulsion."* Our Python verifier tests all $3^8 = 6,561$ orthogonal spin assignments on a flush `2 × 2 × 2` tangent cube ( $\Delta z = 2$ ) and proves **0 valid states exist**—stacking two `He-4` sheets flush at $\Delta z = 2$ forces illegal Equator-on-Equator clashes!
+To build 3D heavy elements, nature separates `He-4` sheets to $\mathbf{\Delta z = 4}$ and bolts **`−Z` Neutron Gaskets** into the `z = ±2` bridge pockets on `(g_x + g_y) mod 4 = 0` (`P-31`, `Cl-35`, `Fe-56`, `Au-197`, `Hg-200`)!
 
 ---
 
