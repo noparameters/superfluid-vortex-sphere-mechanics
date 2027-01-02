@@ -37,10 +37,10 @@ Yet when twentieth-century physicists built giant particle accelerators to slam 
 ### Defining Our Starting Fluid Blocks (`Equations F1–F3` & `Axioms 1–3`)
 Everything in our mechanics starts from **one frictionless, incompressible fluid** filling space (**Equations `F1–F3`**), with **zero fitted parameters**:
 
-- **The Superfluid Ocean (`F1–F3`):** Cannot be compressed ($\nabla\cdot\mathbf{u}=0$, `F1`), has zero viscosity ($\nu = 0$, `F2`), and rests at background pressure $p_\infty = \tfrac{1}{2}\rho_0 c^2$ (`F3`).
-- **`1 Seed` (`1 S` — The Hollow `p = 0` Bubble):** Fast flow lowers pressure (Bernoulli's law). At speed $c$, pressure hits **zero ($p = 0$)**, opening a hollow cavitation bubble of radius **`1 Seed` (`1 S = 0.1051 fm`)**. Flying free at speed $c$, a Seed-Pearl is **Light**.
+- **The Superfluid Ocean (`F1–F3`):** Cannot be compressed ( $\nabla\cdot\mathbf{u}=0$, `F1`), has zero viscosity ( $\nu = 0$, `F2`), and rests at background pressure $p_\infty = \tfrac{1}{2}\rho_0 c^2$ (`F3`).
+- **`1 Seed` (`1 S` — The Hollow `p = 0` Bubble):** Fast flow lowers pressure (Bernoulli's law). At speed $c$, pressure hits **zero ( $p = 0$ )**, opening a hollow cavitation bubble of radius **`1 Seed` (`1 S = 0.1051 fm`)**. Flying free at speed $c$, a Seed-Pearl is **Light**.
 - **`1 Pearl` (`1 P = 8 S` — The Unit Pearl, `Axiom 1`):** Folding **strictly one** `Seed-Pearl` inside four perpendicular tumbling shells of radii **`1 S : 2 S : 4 S : 8 S`** (`Y–X–Y–Z`) creates the **only permanent sphere of matter**: a **Proton (`+Z`)** or **Neutron (`-Z`)** of outer radius **`1 P = 8 S = 0.84075 fm`** and base dynamic pressure head **`1 Head` (`1 H₀ = ½ M₀ c² = 469.136 MeV`, so `1 Proton = 2 H₀ = 938.272 MeV`)**.
-- **Charge-Channeling & Nested `1 : 8` Octaves (`Axioms 2–3`):** Every Unit Pearl pulls fluid **IN down two `39.664°` Cyan Polar Funnels** (at **`2×` speed**) and throws fluid **OUT across one `90°` Gold Equatorial Disc** (at **`1×` speed**), stirring nested **`1 : 8` Octave Shells** ($R_M = 8^M\text{ P}$, energy $\text{H}_M = \text{H}_0 / 64^M$) that close an atom's chemical boundary at **`Octave M = 5`** (`0.4369 eV`).
+- **Charge-Channeling & Nested `1 : 8` Octaves (`Axioms 2–3`):** Every Unit Pearl pulls fluid **IN down two `39.664°` Cyan Polar Funnels** (at **`2×` speed**) and throws fluid **OUT across one `90°` Gold Equatorial Disc** (at **`1×` speed**), stirring nested **`1 : 8` Octave Shells** ( $R_M = 8^M\text{ P}$, energy $\text{H}_M = \text{H}_0 / 64^M$ ) that close an atom's chemical boundary at **`Octave M = 5`** (`0.4369 eV`).
 
 ### Why High-Energy Beams See "Three Quarks" — Yet Never Pull One Out!
 Look back at Right Panel `18B` above. Suppose you fire high-energy particles into a swirling **Unit Pearl** (`1968` SLAC deep-inelastic scattering experiments). What do incoming projectiles hit?
@@ -74,25 +74,25 @@ Look at Left Panel `19A` above. By **Axiom 1**, a Unit Pearl has outer radius **
 ### Two Hard Mathematical Walls Forbid a Fourth Generation (`Panel 19B`)
 Why can't nature add a fourth step—either *smaller* inside `1 S` or *larger* outside `8 S`?
 
-1. **The Inner `p = 0` Vacuum Wall (`Equation F3`, $p \ge 0$):**
-   At the third depth `r₁ = 1 S`, fluid swirl reaches the speed limit $c$ and fluid pressure drops all the way to **exact zero ($p = 0$)**—opening an empty hollow cavitation pocket! Because pressure in a fluid without tension cannot drop below zero, **there is zero fluid inside `r < 1 S` to build a fourth (`½ S`) inner wheel**.
+1. **The Inner `p = 0` Vacuum Wall (`Equation F3`, $p \ge 0$ ):**
+   At the third depth `r₁ = 1 S`, fluid swirl reaches the speed limit $c$ and fluid pressure drops all the way to **exact zero ( $p = 0$ )**—opening an empty hollow cavitation pocket! Because pressure in a fluid without tension cannot drop below zero, **there is zero fluid inside `r < 1 S` to build a fourth (`½ S`) inner wheel**.
 2. **The Outer Polar-Choke Wall (`Axiom 1`, Machine-Proved in Lean 4):**
    What if you tried wrapping a *fifth* tumbling gimbal (`K = 5`, radii `1 : 2 : 4 : 8 : 16`) around the outside? Our computer-verified Lean 4 theorem (`6/24` polar-cone unicity proof) shows that for `K = 4`, the inner arm offsets (`4 + 2 + 1 = 7`) plus the Seed radius (`+ 1 = 8`) reach `8` *only on the equator*, keeping **`39.664°` polar drains** open; at `K = 5` (`8 + 4 + 2 + 1 + 1 = 16`), the inner core swings across the poles, **plugging its own intake drains** like a stopper in a sink!
 
-*(Experimental confirmation: Measurements of `Z⁰` boson decays at CERN's LEP collider counted the exact number of active light generations in nature and found **$N_{\text{gen}} = 2.984 \pm 0.008 = \mathbf{3}$**—confirming `3` as nature's hard ceiling.)*
+*(Experimental confirmation: Measurements of `Z⁰` boson decays at CERN's LEP collider counted the exact number of active light generations in nature and found $\mathbf{N_{\text{gen}} = 2.984 \pm 0.008 = \mathbf{3}}$ —confirming `3` as nature's hard ceiling.)*
 
 ---
 
 ## Chapter 4 · Why Neutrinos Weigh `~7–50 meV` and Leptons Lock at `2 / 3`
 
-Once we recognize that our `1 : 8` Octave Ladder steps dynamic pressure energy by **`64×` per octave** ($\text{H}_M = \text{H}_0 / 64^M$), the "mysterious" `12`-order-of-magnitude gap from tiny neutrinos up to heavy collider shocks ceases to be mysterious—it is simply **`7` octaves of `1 : 64` fluid gear ratios (`64⁷ ≈ 4.4 × 10¹²`)**!
+Once we recognize that our `1 : 8` Octave Ladder steps dynamic pressure energy by **`64×` per octave** ( $\text{H}_M = \text{H}_0 / 64^M$ ), the "mysterious" `12`-order-of-magnitude gap from tiny neutrinos up to heavy collider shocks ceases to be mysterious—it is simply **`7` octaves of `1 : 64` fluid gear ratios (`64⁷ ≈ 4.4 × 10¹²`)**!
 
 ![Chapter 4 Plate: Ghostly M = 6 Neutrino Twist Ripples (6.83 meV) and the 3-Axis 2/3 Lepton Symmetry](../figures/plate_20_neutrinos_leptons_and_koide_2_3_lock.png)
 
 ### 1. Why Neutrinos Are Millions of Times Lighter Than an Electron (`Octave M = 6`)
-Look at Left Panel `20A` above. In Chapter 5 of the main monograph, we saw that room-temperature thermal jiggling (`38.78 meV` at `300 K`) cuts off an atom's closed charge loops at **`Octave M = 5`** ($\text{H}_5 = 436.9\text{ meV} = 0.4369\text{ eV}$).
+Look at Left Panel `20A` above. In Chapter 5 of the main monograph, we saw that room-temperature thermal jiggling (`38.78 meV` at `300 K`) cuts off an atom's closed charge loops at **`Octave M = 5`** ( $\text{H}_5 = 436.9\text{ meV} = 0.4369\text{ eV}$ ).
 
-Now step **just one octave further out** to **`Octave M = 6`** ($R_6 = 8^6\text{ P} = 2.204\text{ Å}$) and divide `H₅` by `64` with **zero free parameters**:
+Now step **just one octave further out** to **`Octave M = 6`** ( $R_6 = 8^6\text{ P} = 2.204\text{ Å}$ ) and divide `H₅` by `64` with **zero free parameters**:
 
 $$1\text{ H}_6 = \frac{\text{H}_0}{64^6} = \frac{469.136\text{ MeV}}{68,719,476,736} = \mathbf{6.827\text{ meV}} \quad (0.00683\text{ eV}!)$$
 
@@ -101,13 +101,13 @@ Two lifelong puzzles about neutrinos solve themselves on the spot:
 - **Why Neutrino Masses Sit at `~0.007 – 0.050 eV`:** Solar and atmospheric neutrino oscillation experiments measure mass-splitting scales of **`8.6 meV`** (`= 1.26 H₆`) and **`50.1 meV`** (`≈ 7 H₆ = 47.8 meV`, right at the ambient thermal cutoff rim!)—landing squarely in the `M = 6` octave with zero Yukawa fine-tuning!
 
 ### 2. Electron, Muon, and Tau — Three Shed Spin-Shell Wakes Locked at `2 / 3` (`Panel 20B`)
-Unlike Protons, charged leptons (`electron`, `muon`, `tau`) contain **no `K = 4` nuclear core**—when a `muon` or `tau` decays, no proton is left behind. Mechanically, they are **pure spin-shell shedding wakes** peeled off at three successive radial depths, using our `137` coupling ($\alpha^{-1} = 137.036$) and `1 P` spin potential ($U_{\text{spin}}(1\text{ P}) = \kappa_0 / r_0 = 1.7127\text{ MeV}$):
+Unlike Protons, charged leptons (`electron`, `muon`, `tau`) contain **no `K = 4` nuclear core**—when a `muon` or `tau` decays, no proton is left behind. Mechanically, they are **pure spin-shell shedding wakes** peeled off at three successive radial depths, using our `137` coupling ( $\alpha^{-1} = 137.036$ ) and `1 P` spin potential ( $U_{\text{spin}}(1\text{ P}) = \kappa_0 / r_0 = 1.7127\text{ MeV}$ ):
 
 1. **Electron (`Generation 1`, `M = 4` Covalent Spin-Shell Wake):** As derived in [`OCTAVES_TIERS_AND_PEARL_UNITS.md`](./OCTAVES_TIERS_AND_PEARL_UNITS.md), matching the `M = 4` covalent head (`1 H₄`) and `2 C₁` atomic contact potential predicts an effective shell-wake inertia of **`0.5075 MeV`** vs. measured **`0.5110 MeV`** (**`99.32%`**).
 2. **Muon (`Generation 2`, `M = 0` Unit-Pearl Rim Wake):** Stepping inward by the `3/2` Kelvin added-mass $\alpha^{-1}$ factor (`((3/2)α⁻¹ + 1) m_e`) gives **`105.55 MeV`** vs. measured **`105.66 MeV`** (**`99.89%`**; also `64 U_spin(1 P) = 109.6 MeV`).
-3. **Tau (`Generation 3`, `1-Seed` Throat Wake & Exact `2 / 3` 3D Axis Lock):** Compressing `16×` deeper onto the `1-Seed` throat (`1,024 U_spin(1 P)`) gives **`1,753.8 MeV`** (**`98.70%`** of `1,776.86 MeV`). Even better, because the three spin wakes project onto the **three mutually perpendicular axes `(X, Y, Z)` of 3D space** at a symmetric `45°` cone angle ($\cos^2 45^\circ = \tfrac{1}{2}$) relative to the `(1, 1, 1)` diagonal (discovered empirically by Yoshio Koide in `1981`), their masses obey the exact geometric identity:
+3. **Tau (`Generation 3`, `1-Seed` Throat Wake & Exact `2 / 3` 3D Axis Lock):** Compressing `16×` deeper onto the `1-Seed` throat (`1,024 U_spin(1 P)`) gives **`1,753.8 MeV`** (**`98.70%`** of `1,776.86 MeV`). Even better, because the three spin wakes project onto the **three mutually perpendicular axes `(X, Y, Z)` of 3D space** at a symmetric `45°` cone angle ( $\cos^2 45^\circ = \tfrac{1}{2}$ ) relative to the `(1, 1, 1)` diagonal (discovered empirically by Yoshio Koide in `1981`), their masses obey the exact geometric identity:
 
-$$Q_{\text{3D}} = \frac{m_e + m_\mu + m_\tau}{\left(\sqrt{m_e} + \sqrt{m_\mu} + \sqrt{m_\tau}\right)^2} = \mathbf{\frac{2}{3} = 0.666667} \qquad \left(\text{Lab Measured: } \mathbf{0.666661 — 99.9986\%!}\right)$$
+$$Q_{\text{3D}} = \frac{m_e + m_\mu + m_\tau}{\left(\sqrt{m_e} + \sqrt{m_\mu} + \sqrt{m_\tau}\right)^2} = \mathbf{\frac{2}{3} = 0.666667} \qquad \left(\text{Lab Measured: } \mathbf{0.666661}\right)$$
 
 *(Notice that exact **`2 / 3`** ratio again—the very same `2 / 3` 3D superfluid equipartition fraction that governs cosmic recirculation in [`THE_COSMOLOGICAL_CONSTANT_SOLVED_MECHANICALLY.md`](./THE_COSMOLOGICAL_CONSTANT_SOLVED_MECHANICALLY.md)!)*
 
@@ -129,12 +129,12 @@ Look at Left Panel `21A` above. Compare a permanent **Gold-197 nucleus** on the 
    Because `1 Unit Pearl` has `8×` the radius of its internal `1-Seed` hollow bubble (`1 P = 8 S`), **one Proton contains `8 × 8 × 8 = 8³ = 512` Seed-volumes**!
    When the Fermilab Tevatron or CERN's Large Hadron Collider slams two protons together hard enough to compress all **`512` Seed-volumes** of a Unit Pearl's base dynamic head (`1 H₀ = 469.136 MeV`) onto a **single `r = 1 S` cavitation bubble wall**, compute the maximum `1-Seed` cavitation ceiling with **zero free parameters**:
 
-$$E_{\text{ceiling}} = 8^3 \times 1\text{ H}_0 = 512 \times 469.136\text{ MeV} = \mathbf{240.20\text{ GeV}} \qquad \left(\text{Electroweak Vacuum Scale } v = \mathbf{246.22\text{ GeV} — 97.6\%!}\right)$$
+$$E_{\text{ceiling}} = 8^3 \times 1\text{ H}_0 = 512 \times 469.136\text{ MeV} = \mathbf{240.20\text{ GeV}} \qquad \left(\text{Electroweak Vacuum Scale } v = \mathbf{246.22\text{ GeV}}\right)$$
 
 3. **Take the `45°` (`1 / √2`) Maximum Shear Shock of That `512 H₀` Ceiling:**
    In 3D fluid mechanics, maximum shear rupture occurs at `45°` (`RMS factor 1 / √2`):
 
-$$m_{\text{top}}^{\text{predicted}} = \frac{512\,\text{H}_0}{\sqrt{2}} = 8^{5/2}\,M_p = \mathbf{181.02\text{ Proton Masses}} = \mathbf{169.85\text{ GeV}} \qquad \left(\text{Lab Measured Top: } \mathbf{172.69\text{ GeV} — 98.35\%!}\right)$$
+$$m_{\text{top}}^{\text{predicted}} = \frac{512 \text{H}_0}{\sqrt{2}} = 8^{5/2} M_p = \mathbf{181.02\text{ Proton Masses}} = \mathbf{169.85\text{ GeV}} \qquad \left(\text{Lab Measured Top: } \mathbf{172.69\text{ GeV}}\right)$$
 
 **Mystery completely dissolved!** A Top Quark is **not** a permanent little pebble `184×` heavier than a proton hiding inside ordinary matter! It is **the `512 / √2` maximum `1-Seed` cavitation shockwave created when a collider crushes `512` Seed-volumes of fluid head onto one tiny `1-Seed` bubble wall**!
 - Because `512 / (2√2) = 181.02` compressed Seed-heads inside one collision zone equals the mass-energy of **`181` to `197` uncompressed protons sitting side by side**, that single compressed flash briefly weighs as much as a **Tungsten (`W-184`) or Gold (`Au-197`) atom**!
@@ -145,11 +145,11 @@ Look at the white CERN experimental tick marks on Right Panel `21B` above. Every
 
 | High-Energy Collider Mode (`All Decay in ~10⁻²⁵ s`) | Pure Zero-Parameter Pearl Formula | Predicted Mass | Measured CERN / PDG Mass | Agreement |
 | :--- | :---: | :---: | :---: | :---: |
-| **Electroweak Cavitation Ceiling (`v`)** | $8^3\,\text{H}_0 = 512\,\text{H}_0$ | **`240.20 GeV`** | `246.22 GeV` | **`97.55%`** |
-| **Top Quark (`45°` Maximum Shear Shock)** | $\frac{1}{\sqrt{2}} \times 512\,\text{H}_0 = 181.02\,M_p$ | **`169.85 GeV`** | `172.69 GeV` | **`98.35%`** |
-| **Higgs Boson (`1/2` Radial Breathing Mode)** | $\frac{1}{2} \times 512\,\text{H}_0 \;\text{to}\; \alpha^{-1} M_p$ | **`120.1 – 128.6 GeV`** *(mid `124.3`)* | `125.25 GeV` | **`99.27%`** *(bracketed)* |
-| **`Z⁰` Boson (`3/8` Neutral Axial Spin Shock)** | $\frac{3}{8} \times 512\,\text{H}_0 = 192\,\text{H}_0$ | **`90.07 GeV`** | `91.19 GeV` | **`98.78%`** |
-| **`W±` Boson (`1/3` Three-Axis Vector Shock)** | $\frac{1}{3} \times 512\,\text{H}_0$ | **`80.07 GeV`** | `80.38 GeV` | **`99.61%`** |
+| **Electroweak Cavitation Ceiling (`v`)** | $8^3 \text{H}_0 = 512 \text{H}_0$ | **`240.20 GeV`** | `246.22 GeV` | **`97.55%`** |
+| **Top Quark (`45°` Maximum Shear Shock)** | $\frac{1}{\sqrt{2}} \times 512 \text{H}_0 = 181.02 M_p$ | **`169.85 GeV`** | `172.69 GeV` | **`98.35%`** |
+| **Higgs Boson (`1/2` Radial Breathing Mode)** | $\frac{1}{2} \times 512 \text{H}_0 \text{ to } \alpha^{-1} M_p$ | **`120.1 – 128.6 GeV`** *(mid `124.3`)* | `125.25 GeV` | **`99.27%`** *(bracketed)* |
+| **`Z⁰` Boson (`3/8` Neutral Axial Spin Shock)** | $\frac{3}{8} \times 512 \text{H}_0 = 192 \text{H}_0$ | **`90.07 GeV`** | `91.19 GeV` | **`98.78%`** |
+| **`W±` Boson (`1/3` Three-Axis Vector Shock)** | $\frac{1}{3} \times 512 \text{H}_0$ | **`80.07 GeV`** | `80.38 GeV` | **`99.61%`** |
 
 > **Honest Scientific Summary:** Without introducing a single Yukawa coupling knob, Higgs field parameter, color-gluon force, or fourth generation, **one `1 : 8` Unit Pearl (`1 P = 8 S`, `1 H₀ = 469.14 MeV`)** automatically produces:
 > 1. **Strictly `3` generations** (`8 S → 4 S → 2 S → 1 S`, bounded below by $p = 0$ cavitation vacuum and above by the Lean 4 `39.7°` polar-drain theorem).

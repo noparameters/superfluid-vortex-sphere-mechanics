@@ -19,11 +19,11 @@ In **Three-Axiom Superfluid Vortex-Sphere Mechanics**, everything in nature is b
 
 ### Defining Our Six Fundamental Terms (Step by Step)
 
-1. **The Superfluid Ocean:** Space is not an empty void. It is filled everywhere with a continuous fluid that **cannot be squished** (`incompressible`, $\nabla \cdot \mathbf{u} = 0$), has **zero friction** (`zero viscosity`, $\nu = 0$, so whirlpools spin forever without slowing down), and rests under steady background pressure $p_\infty = \tfrac{1}{2}\rho_0 c^2$.
-2. **Cavitation & `1 Light` (`1 c`):** Fast-moving fluid has lower pressure than still fluid (Bernoulli's principle—the same law that lifts airplane wings and makes hollow bubbles on fast boat propellers). Because pressure cannot drop below zero ($p \ge 0$), fluid can never spin faster than a natural speed limit **`1 c`** ("the speed of light"). Right at speed `1 c`, pressure hits zero ($p = 0$) and a tiny hollow vortex eye opens up.
+1. **The Superfluid Ocean:** Space is not an empty void. It is filled everywhere with a continuous fluid that **cannot be squished** (`incompressible`, $\nabla \cdot \mathbf{u} = 0$ ), has **zero friction** (`zero viscosity`, $\nu = 0$, so whirlpools spin forever without slowing down), and rests under steady background pressure $p_\infty = \tfrac{1}{2}\rho_0 c^2$.
+2. **Cavitation & `1 Light` (`1 c`):** Fast-moving fluid has lower pressure than still fluid (Bernoulli's principle—the same law that lifts airplane wings and makes hollow bubbles on fast boat propellers). Because pressure cannot drop below zero ( $p \ge 0$ ), fluid can never spin faster than a natural speed limit **`1 c`** ("the speed of light"). Right at speed `1 c`, pressure hits zero ( $p = 0$ ) and a tiny hollow vortex eye opens up.
 3. **`1 Seed` (`1 S` — The Seed-Pearl):** That smallest hollow spinning eye of radius **`1 S`** is called a **Seed-Pearl** (`K = 1`). When a lone Seed-Pearl flies straight through the calm ocean at speed `1 c`, we see it as a particle of **Light (a photon)**.
 4. **`1 Pearl` (`1 P = 8 S` — The Unit Pearl):** When **one** Seed-Pearl (`1 S`) folds inside four perpendicular tumbling fluid shells of radii **`1 S : 2 S : 4 S : 8 S`**, it orbits in place as a stable sphere of matter called a **Unit Pearl** (**a Proton or Neutron**) of radius **`1 P = 8 S`**. Two Unit Pearls locked flush edge-to-pole sit **`2 P` (`16 Seeds`)** apart from center to center.
-5. **`1 Beat` (`1 B₀ = π P / c`):** Nature's natural tick of time—how long it takes flow moving at speed `1 c` to travel halfway around the Unit Pearl's rim from North Pole to South Pole ($\pi \text{ P} / c$).
+5. **`1 Beat` (`1 B₀ = π P / c`):** Nature's natural tick of time—how long it takes flow moving at speed `1 c` to travel halfway around the Unit Pearl's rim from North Pole to South Pole ( $\pi \text{ P} / c$ ).
 6. **`1 Head` (`1 H₀ = ½ M₀ c²`):** Nature's natural unit of pressure energy—the kinetic pressure head of one Unit Pearl of displaced fluid mass $M_0$ swirling at `1 c` (so a proton's full rest energy $M_0 c^2$ is simply **`2 H₀`**).
 
 ![Step 1 Diagram: Throwing Away Planetary Decimals and Watching Planck's Constant Collapse to 1](../figures/plate_07_pearl_units_and_planck_unity.png)
@@ -31,11 +31,9 @@ In **Three-Axiom Superfluid Vortex-Sphere Mechanics**, everything in nature is b
 ### First Big Surprise: Planck's Constant `h` Collapses Into `1`!
 In standard quantum physics, **Planck's constant (`h`)** is taught as a mysterious microscopic number (`6.626 × 10⁻³⁴ Joule·seconds`). Watch what happens when we measure a proton's spin in **Seeds (`S`)**, **Pearls (`P`)**, **Beats (`B₀`)**, and **Heads (`H₀`)**:
 
-- A proton's spin-`1/2` angular momentum ($\tfrac{1}{2}\hbar$) is literally its mass $M_0$ swirling at speed `1 c` at the lever-arm radius of its internal **`1 : 8` Seed-Pearl (`1 S = 1/8 P`)**—matching laboratory measurements to **`99.942%`** (inside the experimental uncertainty of the proton's radius!):
+- A proton's spin-`1/2` angular momentum ( $\tfrac{1}{2}\hbar$ ) is literally its mass $M_0$ swirling at speed `1 c` at the lever-arm radius of its internal **`1 : 8` Seed-Pearl (`1 S = 1/8 P`)**—matching laboratory measurements to **`99.942%`** (inside the experimental uncertainty of the proton's radius!):
 
-$$\tfrac{1}{2}\hbar = M_0 c \cdot (1\text{ S}) = \left(\frac{2\text{ H}_0}{c}\right)\left(\frac{1}{8}\text{ P}\right) = \frac{1}{4}\text{ H}_0 \frac{\text{P}}{c} \quad\Longrightarrow\quad \hbar = \frac{1}{2}\text{ H}_0 \frac{\text{P}}{c}$$
-
-- Now multiply $\hbar$ by $2\pi$ to get the full **Planck constant `h = 2π ħ`**:
+$$\tfrac{1}{2}\hbar = M_0 c \cdot (1\text{ S}) = \left(\frac{2\text{ H}_0}{c}\right)\left(\frac{1}{8}\text{ P}\right) = \frac{1}{4}\text{ H}_0 \frac{\text{P}}{c} \quad\Longrightarrow\quad \hbar = \frac{1}{2}\text{ H}_0 \frac{\text{P}}{c}$$- Now multiply $\hbar$ by $2\pi$ to get the full **Planck constant `h = 2π ħ`**:
 
 $$h = 2\pi \left(\frac{1}{2}\text{ H}_0 \frac{\text{P}}{c}\right) = \text{H}_0 \left(\frac{\pi \text{ P}}{c}\right) = \mathbf{1\text{ H}_0 \times 1\text{ B}_0 = 1}$$
 
@@ -48,12 +46,12 @@ $$h = 2\pi \left(\frac{1}{2}\text{ H}_0 \frac{\text{P}}{c}\right) = \text{H}_0 \
 ### Defining the Four Rungs of Nature's Scaling Ladder
 Because our Three Fluid Equations contain **no built-in size limit**, a spinning whirlpool sphere works identically when scaled up in size. Just like music repeats notes every **octave**, superfluid whirlpools scale up in clean geometric gears:
 
-1. **A Binary Step (`1 : 2` Doubling, `b`):** Doubling a sphere's radius by **`2×`** ($R_b = 2^b\text{ P}$). Inside one Unit Pearl (`1 P = 8 S`), there are **three** binary doublings from the Seed-Pearl to the outer rim: `1 S → 2 S → 4 S → 8 S = 1 P`.
-2. **An Octave (`1 : 8` Step, `P_M = 8^M P`):** Three binary doublings ($2^3 = 8$) make **one Octave (`M`)**—matching the exact **`1 : 8`** Seed-to-Pearl proportion! Each time you step up **one Octave** (`M → M + 1`):
-   - **Radius (`P_M`)** grows **`8×` wider** ($1\text{ P}_M = 8^M\text{ P}$).
-   - **Swirl Speed (`u_M`)** slows **`8×` gentler** ($u_M = c / 8^M$).
-   - **Energy (`1 H_M`)** drops **`64×` smaller** ($\text{H}_M = \text{H}_0 / 64^M$, because energy goes as speed squared: $8^2 = 64$).
-   - **Beat Time (`1 B_M`)** stretches **`64×` slower** ($\text{B}_M = 64^M\text{ B}_0$, because an `8×`-wider rim traveled `8×` slower takes $8 \times 8 = 64\times$ longer!).
+1. **A Binary Step (`1 : 2` Doubling, `b`):** Doubling a sphere's radius by **`2×`** ( $R_b = 2^b\text{ P}$ ). Inside one Unit Pearl (`1 P = 8 S`), there are **three** binary doublings from the Seed-Pearl to the outer rim: `1 S → 2 S → 4 S → 8 S = 1 P`.
+2. **An Octave (`1 : 8` Step, `P_M = 8^M P`):** Three binary doublings ( $2^3 = 8$ ) make **one Octave (`M`)**—matching the exact **`1 : 8`** Seed-to-Pearl proportion! Each time you step up **one Octave** (`M → M + 1`):
+   - **Radius (`P_M`)** grows **`8×` wider** ( $1\text{ P}_M = 8^M\text{ P}$ ).
+   - **Swirl Speed (`u_M`)** slows **`8×` gentler** ( $u_M = c / 8^M$ ).
+   - **Energy (`1 H_M`)** drops **`64×` smaller** ( $\text{H}_M = \text{H}_0 / 64^M$, because energy goes as speed squared: $8^2 = 64$ ).
+   - **Beat Time (`1 B_M`)** stretches **`64×` slower** ( $\text{B}_M = 64^M\text{ B}_0$, because an `8×`-wider rim traveled `8×` slower takes $8 \times 8 = 64\times$ longer!).
    - **Notice the miracle:** At *every* Octave `M`, $\text{H}_M \times \text{B}_M = (\text{H}_0 / 64^M) \times (64^M\text{ B}_0) = \mathbf{1\text{ H}_0 \cdot \text{B}_0 = 1}$!
 3. **A Crown (`5 Octaves = 8⁵ = 32,768×`, `C_k = P_{5k}`):** Why is **five Octaves** so special? Because at room temperature (`300 K`), random thermal jiggling in the ocean cuts off an atom's outer spin shells right at **Octave `M = 5`**! Stepping up **five Octaves at once (`8⁵ = 32,768×`)** takes you from a nuclear proton (`Crown 0`) straight to a complete chemical **Atom (`Crown 1`)**—and every `5` Octaves after that opens a brand-new world!
 4. **A Tier (`Tiers 0 – 7`):** A physical stage of construction where closed vortex building blocks from one Crown snap together to build the machinery of the next world up (from `Tier 0` Light Seeds and `Tier 1` Nuclei up to `Tier 4` Living Cells, `Tier 5` Stars/Planets, `Tier 6` Galaxies, and `Tier 7` the Cosmic Horizon).
@@ -78,16 +76,16 @@ Now erase the metric system and write those exact same things in **Crowns** (`C�
 
 1. A Proton is **`1 C₀`** (`1 P`).
 2. An Atom closes 5 octaves higher at **`1 C₁`** (`8⁵ P`), where its outer boundary pressure head is **`1 H₅ = H₀ / (8⁵)² = H₀ / 8¹⁰`**.
-3. Visible colors (Red, Yellow-Green, Blue, Violet) are the `4th, 5th, 6th, and 7th` vibration harmonics of that atomic rim: $E_k = k\,\text{H}_5$ ($k = 4, 5, 6, 7$).
-4. How far does a spinning Seed-Pearl of Light travel during one full rotation ($\lambda_k = h c / E_k$, using $h c = \pi\,\text{H}_0\,\text{P}$)? Divide in one line:
+3. Visible colors (Red, Yellow-Green, Blue, Violet) are the `4th, 5th, 6th, and 7th` vibration harmonics of that atomic rim: $E_k = k \text{H}_5$ ( $k = 4, 5, 6, 7$ ).
+4. How far does a spinning Seed-Pearl of Light travel during one full rotation ( $\lambda_k = h c / E_k$, using $h c = \pi \text{H}_0 \text{P}$ )? Divide in one line:
 
-$$\lambda_k = \frac{\pi\,\text{H}_0\,\text{P}}{k\,(\text{H}_0 / 8^{10})} = \frac{\pi}{k}\,8^{10}\text{ P} = \mathbf{\frac{\pi}{k}\,\text{C}_2}$$
+$$\lambda_k = \frac{\pi \text{H}_0 \text{P}}{k (\text{H}_0 / 8^{10})} = \frac{\pi}{k} 8^{10}\text{ P} = \mathbf{\frac{\pi}{k} \text{C}_2}$$
 
 Look at what that single fraction says for `k = 4, 5, 6, 7`:
-- **Red Light (`k = 4`):** $(\pi / 4)\,\text{C}_2 = \mathbf{0.785\text{ C}_2}$ (`709 nm`)
-- **Green-Yellow Light (`k = 5`):** $(\pi / 5)\,\text{C}_2 = \mathbf{0.628\text{ C}_2}$ (`567 nm`)
-- **Blue Light (`k = 6`):** $(\pi / 6)\,\text{C}_2 = \mathbf{0.524\text{ C}_2}$ (`473 nm`)
-- **Violet Light (`k = 7`):** $(\pi / 7)\,\text{C}_2 = \mathbf{0.449\text{ C}_2}$ (`405 nm`)
+- **Red Light (`k = 4`):** $\bigl(\pi / 4\bigr) \text{C}_2 = \mathbf{0.785\text{ C}_2}$ (`709 nm`)
+- **Green-Yellow Light (`k = 5`):** $\bigl(\pi / 5\bigr) \text{C}_2 = \mathbf{0.628\text{ C}_2}$ (`567 nm`)
+- **Blue Light (`k = 6`):** $\bigl(\pi / 6\bigr) \text{C}_2 = \mathbf{0.524\text{ C}_2}$ (`473 nm`)
+- **Violet Light (`k = 7`):** $\bigl(\pi / 7\bigr) \text{C}_2 = \mathbf{0.449\text{ C}_2}$ (`405 nm`)
 
 > **Why Life Sits at Crown `C₂`:** Because energy drops as the *square* of radius (`(8⁵)² = 8¹⁰`), **light emitted by Crown-1 Atoms (`C₁`) automatically lands at `0.45 C₂` to `0.79 C₂`—the exact Crown-2 scale of a Living Cell (`1 C₂ = 8¹⁰ P`)!** That is why living cells evolved at Crown `C₂` to harvest sunlight (photosynthesis) and see colors (retinal cones), and why optical microscopes can see living cells (`1 C₂`) down to `~½ C₂`, yet can never see individual atoms (`1 C₁`)!
 
